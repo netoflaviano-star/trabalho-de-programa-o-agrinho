@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho - Growth Pulse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <div class="logo">Agrinho <span>Growth Pulse</span></div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#sobre">Sobre o Projeto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <h1>Monitoramento Inteligente para o Campo</h1>
+            <p>Inovação tecnológica aplicada à agricultura sustentável. Trabalho escolar focado no acompanhamento do crescimento eficiente de cultivos.</p>
+            <a href="#dashboard" class="btn-primary">Ver Dashboard</a>
+        </section>
+
+        <section id="dashboard" class="dashboard">
+            <h2>Métricas de Crescimento em Tempo Real</h2>
+            
+            <div class="cards-container">
+                <div class="card">
+                    <h3>Umidade do Solo</h3>
+                    <p class="metric" id="umidade">68%</p>
+                    <span class="status ideal">Ideal</span>
+                </div>
+                
+                <div class="card">
+                    <h3>Temperatura do Ambiente</h3>
+                    <p class="metric" id="temperatura">24°C</p>
+                    <span class="status ideal">Estável</span>
+                </div>
+                
+                <div class="card">
+                    <h3>Crescimento Médio</h3>
+                    <p class="metric" id="crescimento">12.5 cm</p>
+                    <span class="status fase">Fase Inicial</span>
+                </div>
+            </div>
+
+            <button id="btn-atualizar" class="btn-secondary">Atualizar Dados do Campo</button>
+        </section>
+
+        <section id="sobre" class="about">
+            <h2>Sobre o Nosso Projeto</h2>
+            <p>Este sistema faz parte de uma iniciativa escolar voltada para o programa <b>Agrinho</b>. O objetivo do <strong>Growth Pulse</strong> é monitorar de forma precisa os indicadores vitais do solo e do clima, permitindo que pequenos produtores tomem decisões baseadas em dados práticos, economizando água e otimizando a colheita.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Agrinho Growth Pulse - Projeto Escolar Técnico. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

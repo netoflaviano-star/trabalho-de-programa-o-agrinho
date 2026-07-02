@@ -1,0 +1,200 @@
+/* Configurações Gerais e Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #506d5a;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Menu de Navegação */
+header {
+    background-color: #05792c;
+    color: #6cd462;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header .logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+header .logo span {
+    color: #32b879;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #52b788;
+}
+
+/* Banner Principal (Hero) */
+.hero {
+    background: linear-gradient(rgba(27, 67, 50, 0.85), rgba(27, 67, 50, 0.95)), 
+                url('https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&q=80&w=1200') no-repeat center center/cover;
+    color: #57ce5d;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 650px;
+    margin: 0 auto 30px auto;
+    opacity: 0.9;
+}
+
+.btn-primary {
+    background-color: #52b788;
+    color: #1b4332;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    display: inline-block;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #74c69d;
+    transform: translateY(-2px);
+}
+
+/* Painel de Controle (Dashboard) */
+.dashboard {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.dashboard h2 {
+    margin-bottom: 40px;
+    color: #1b4332;
+    font-size: 2rem;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.card {
+    background-color: #6ebd5e;
+    border-radius: 12px;
+    padding: 30px 20px;
+    width: 260px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+    border-top: 6px solid #2d6a4f;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.card .metric {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1b4332;
+    margin-bottom: 12px;
+}
+
+.status {
+    display: inline-block;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* Botão de Atualização */
+.btn-secondary {
+    background-color: #2d6a4f;
+    color: #ffffff;
+    border: none;
+    padding: 14px 35px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-secondary:hover {
+    background-color: #1b4332;
+}
+
+/* Seção Sobre */
+.about {
+    background-color: #65dd77;
+    padding: 65px 5%;
+    text-align: center;
+}
+
+.about h2 {
+    color: #1b4332;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: #2d6a4f;
+    text-align: justify;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1b4332;
+    color: #b7e4c7;
+    text-align: center;
+    padding: 25px;
+    font-size: 0.85rem;
+    border-top: 2px solid #2d6a4f;
+}
